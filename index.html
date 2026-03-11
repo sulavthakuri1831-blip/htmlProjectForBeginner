@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sulav Singh Thakuri">
+    <meta name="description" content="The official website for The Little Taco Shop">
+    <title>The Little Taco Shop</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to The Little Taco Shop</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#about">About <abbr title="The Little Taco Shop">LTS</abbr></a>
+                </li>
+                <li>
+                    <a href="#menu">Our Menu</a>
+                </li>
+                <li>
+                    <a href="hours.html">Store Hours</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact Us</a>
+                </li>
+            </ul>
+        </nav>
+
+        <figure>
+            <img src="tacos_and_drink.png" alt="Tacos and Drink" title="we love tacos!" width="400px" height="267px">
+            <figcaption>
+                <p>Tacos and a Drink</p>
+            </figcaption>
+        </figure>
+    </header>
+    <hr>
+    <main>
+        <!-- Our Content goes here -->
+        <article id="about">
+            <h2>About <abbr title="The Little Taco Shop">LTS</abbr></h2>
+            <p>
+                <!-- time element is a semantic HTML tag used to represent dates, times, or durations, while the datetime attribute provides a machine-readable version of that value. This makes the content understandable not only to humans but also to search engine, browsers, and assistive technologies. -->
+                <abbr title="The Little Taco Shop">LTS</abbr> was founded in <time datetime="2022">2022</time>. Our shop was built from a <b>love of tacos</b> 🌮🌮🌮. We hope our shop adds a unique and interesting place to our little town.
+            </p>
+            <aside>
+                <h3>Taco Trivia</h3>
+                <!-- We have a question that only shows the answer when we click on it; for this we use details element, inside details summary elements and inside summary we ask the questions. we write answer below the summary element using p element, inside the details element; we will see the answer only after clicking the button. -->
+                <details>
+                    <!-- The <aside> element in HTML is a semantic element used to represent content that is tangentially related to the main content of the page. Think of it as a sidebar or extra information that supports the main article but isn’t part of the core narrative. -->
+                    <summary>When did tacos firs appear in the United States?</summary>
+                    <!-- The <summary> element in HTML is used inside a <details> element to provide a visible heading or label that the user can click to expand or collapse additional information. -->
+                    <p>
+                        Jeffery M. Pilcher, taco historian and professor of history at the University of Minnesota, says the earliest mention of tacos in the United States are in a newspaper from <time datetime="1905">1905</time>. (Source: <cite><a href="https://www.smithsonianmag.com/" target="_blank">Smithosonian Magazine</a></cite> )
+                        <!-- In order to put a citation, we use a cite element.
+                        Here we have write: "Source: " after that we put cite element and inisde a cite element we put anchor tag where we put a link to the source and source name in between opening and closing tag of anchor <a> -->
+                    </p>
+                </details>
+            </aside>
+        </article>
+        <hr>
+        <article id="menu">
+            <h2>Our Menu</h2>
+        <table border="">
+            <!-- The <caption> element in HTML is used to provide a title or description for a table. It’s a semantic tag that helps users (and assistive technologies) understand what the table represents. NOTE: By default caption is outside the border; to keep it inside a border we should do styling. -->
+            <caption>Our Tacos</caption>
+            <thead>
+                <tr>
+                    <th>Tacos</th>
+                    <th scope="col"><abbr title="Quantity">Qty</abbr></th>
+                    <th scope="col">Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row" rowspan="3">Crunchy</th>
+                    <td>1</td>
+                    <td>$1.50</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>$2.50</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>$3.25</td>
+                </tr>
+                <tr>
+                    <th scope="row" rowspan="3">Soft</th>
+                    <td>1</td>
+                    <td>$2.00</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>$3.50</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>$4.50</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">Chips &amp; Salsa $2</td>
+                </tr>
+            </tfoot>
+        </table>
+        <br>
+        <p>
+            <a href="#">Back To Top</a>
+        </p>
+    </article>
+    </main>
+    <hr>
+    <footer>
+        <p>Copyright &copy; The Little Taco Shop</p>
+    </footer>
+</body>
+</html>

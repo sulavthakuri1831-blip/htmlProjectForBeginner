@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sulav Singh Thakuri">
+    <meta name="description" content="Contact information for The Little Taco Shop">
+    <title>Contact Us - LTS</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+         <h1>Contact Us</h1>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="#/about">About LTS</a>
+                </li>
+                <li>
+                    <a href="#/menu">Our Menu</a>
+                </li>
+                <li>
+                    <a href="hours.html">Store Hours</a>
+                </li>
+            </ul>
+        </nav>
+
+        <figure>
+            <img src="tacos_close_up.png" alt="Little Taco Shop Tacos" title="Tacos ready to eat" width="400px" height="260px">
+            <figcaption>Little Taco Shop Tacos</figcaption>
+        </figure>
+    </header>
+    <hr>
+    <main>
+        <!-- Our Content -->
+        <section>
+            <h2>Our Contact Form</h2>
+
+            <!-- action attribute specifies where the form data should be sent. method attribute defines how the form data is sent to the server when the user submits it; data goes in the URL (good for search forms) using method="get", data goes in the request body (good for secure or large submissions) using method="post"-->
+            <form action="https://httpbin.org/get" method="get">
+                <!-- https://httpbin.org/get : when we send the form we will be able to see the information in this website. But in real world we use different link. -->
+                <fieldset>
+                    <!-- Now we will put the form inside the field set element. -->
+                    <legend>Send Us a Message</legend>
+                    <p>
+                        <label for="name">Name: </label>
+                        <!-- name attribute inside an input elment is used to identify the data when the form is submitted. it acts like a key-value pair, where the user's input is the value. -->
+                        <input type="text" name="name" id="name" placeholder="Your Name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email: </label>
+                        <input type="email" name="email" id="email" placeholder="Your Email" required>
+                    </p>
+                    <p>
+                        <label for="message">Your Message: </label>
+                        <!-- textarea is little bit different than a text input. -->
+                        <br>
+                        <!-- br tag break the line so now we can see the label is in the top. -->
+                        <textarea name="message" id="message" cols="30" rows="10" placeholder="Type your message here"></textarea>
+                        <!-- The actual message goes inside the opening tag and closing tag of textarea element. -->
+                    </p>
+                </fieldset>
+                <button type="submit">Send</button>
+                <!-- type attribute inside a button element defines the bhavior of the button when clicked. it tells the browser what the button should do in the context of a form. 
+                type = submit (default if not specified); submits the form data to the URL defined in the form's action attribute.
+                type=reset; resets all form fields to their initial values.
+                type=button; does nothing by default. it's used when we want to handle the button's behavior with javascript. -->
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+        <section>
+            <h2>Our Location</h2>
+            <address>
+                555 Taco Temptation Lane, Suite T <br>
+                Kansas City, MO 55555-5555
+                <br><br>
+                <!-- Here we want an actual link that will work to make our phone or whatever mobile device dial the phone number and we can do that with the tel: abbreviation. -->
+                Phone: <a href="tel:+5555555555">555-555-5555</a>
+            </address>
+            <!-- address element is a semantic element used to represent contact information for a person, organization, or website. -->
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>Copyright &#169; The Little Taco Shop</p>
+    </footer>
+</body>
+</html>
